@@ -31,7 +31,7 @@ site-header, site-footer {
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Calibri', sans-serif;
     background-color: #eef2ef; /* A very soft, organic pale green */
     background-image: 
         linear-gradient(to right, rgba(149, 213, 178, 0.15) 0%, transparent 15%),
